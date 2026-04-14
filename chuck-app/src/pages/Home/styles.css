@@ -1,0 +1,39 @@
+.home-container {
+  flex: 1; /* Faz ocupar o maior espaço entre header e footer */
+  background-color: #ff0000; /* Fundo Vermelho */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.main-image {
+  max-width: 400px;
+  height: auto;
+  border: 4px solid black;
+}
+
+.btn-joke {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #000;
+  color: #fff;
+  border: none;
+}
+
+.joke-text {
+  color: white;
+  max-width: 500px;
+  font-weight: bold;
+  font-size: 1.3rem;
+  text-align: center;
+}

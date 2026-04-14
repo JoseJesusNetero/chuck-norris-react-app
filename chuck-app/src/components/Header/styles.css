@@ -1,0 +1,13 @@
+.header-container {
+  width: 100%;
+  background-color: #ffffff; /* Fundo branco */
+  padding: 20px 0;
+  display: flex;
+  justify-content: center; /* Centraliza a logo */
+  border-bottom: 2px solid #ddd;
+}
+
+.header-container img {
+  height: 80px; /* Tamanho visível */
+  width: auto;
+}

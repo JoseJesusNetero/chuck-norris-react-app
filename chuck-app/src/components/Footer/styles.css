@@ -1,0 +1,21 @@
+.footer-container {
+  width: 100%;
+  background-color: #000; /* Fundo preto para combinar com o GIF */
+  display: flex;
+  justify-content: center; /* Centraliza a imagem horizontalmente */
+  align-items: center;     /* Centraliza a imagem verticalmente */
+  
+  /* Deixando a altura um pouco menor que a do header */
+  height: 60px; 
+  padding: 5px 0;
+  border-top: 1px solid #333;
+}
+
+.footer-container img {
+  /* Mantém as proporções originais do GIF */
+  height: 100%;  /* Respeita a altura do container (60px) */
+  width: auto;   /* A largura se ajusta automaticamente para não distorcer */
+  
+  /* Remove qualquer comportamento de esticar */
+  object-fit: contain; 
+}
